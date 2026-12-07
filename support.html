@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Quack Dash</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f9fc;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #0284c7;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1220;
+        --card: #111a2e;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #38bdf8;
+        --border: #1f2937;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem 4rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 2rem 2rem 2.25rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #0369a1;
+      background: #e0f2fe;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    @media (prefers-color-scheme: dark) {
+      .badge { color: #e0f2fe; background: rgba(56, 189, 248, 0.18); }
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+    .lead {
+      margin: 0 0 1.75rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 1.75rem 0 0.6rem;
+      font-size: 1.15rem;
+    }
+    details {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      margin-bottom: 0.75rem;
+    }
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+    }
+    details p {
+      margin: 0.6rem 0 0;
+      color: var(--muted);
+    }
+    .contact-box {
+      background: rgba(2, 132, 199, 0.09);
+      border-left: 4px solid var(--accent);
+      padding: 1rem 1.2rem;
+      border-radius: 10px;
+      margin-top: 1.5rem;
+    }
+    .contact-box p {
+      margin: 0.35rem 0;
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Player Support</span>
+    <h1>Quack Dash Support</h1>
+    <p class="lead">Need help with gameplay, unlocks, or settings? Find quick answers below or get in touch.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <details open>
+      <summary>How do I play Quack Dash?</summary>
+      <p>Tap anywhere on the screen to flap your wings and weave through pipe gates. In Adventure levels, collect golden breadcrumbs along the course to earn 2-star and 3-star ratings and unlock new worlds and ducks.</p>
+    </details>
+
+    <details>
+      <summary>What is the difference between Classic and Turbo modes?</summary>
+      <p>Classic delivers balanced, authentic arcade physics. Turbo ramps up scroll speed and tightens pipe gaps for an extra challenge. Both modes keep their own independent Adventure star maps, world unlocks, and Endless high scores — while unlocked Duck Skins remain shared across your entire collection.</p>
+    </details>
+
+    <details>
+      <summary>How does the Daily Challenge work without an internet connection?</summary>
+      <p>Every day at 00:00 UTC, Quack Dash deterministically generates a brand-new course from the calendar date. That means every player around the world flies the exact same pipes for the day — completely offline.</p>
+    </details>
+
+    <details>
+      <summary>How do I unlock secret worlds and new Duck Skins?</summary>
+      <p>Earn Adventure stars, conquer world finales, climb Classic or Turbo Endless medal milestones (Bronze 50, Silver 150, Gold 300, Platinum 1000), and build Daily Challenge streaks to unlock all 16 duck skins, hidden bonus worlds, and the Grand Champion Crown.</p>
+    </details>
+
+    <details>
+      <summary>How do I mute sound effects or disable haptics?</summary>
+      <p>Open <strong>Settings</strong> from the Home screen to toggle Sound Effects and Haptics independently, or reset all local progress whenever you want a fresh start.</p>
+    </details>
+
+    <div class="contact-box">
+      <p><strong>Still need help?</strong></p>
+      <p>Email us at <a href="mailto:do20922092@gmail.com">do20922092@gmail.com</a> with your iOS/iPadOS version and device model, and we'll get back to you promptly.</p>
+    </div>
+
+    <footer>
+      <a href="index.html">Home</a> &middot; <a href="privacy-policy.html">Privacy Policy</a> &middot; &copy; 2026 Quack Dash
+    </footer>
+  </main>
+</body>
+</html>
