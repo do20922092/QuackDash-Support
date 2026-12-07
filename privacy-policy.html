@@ -113,18 +113,18 @@
     <h2>1. Data We Collect</h2>
     <p><strong>None.</strong> Quack Dash does not collect personal information, usage analytics, crash telemetry, device identifiers, location data, or advertising identifiers.</p>
 
-    <h2>2. Local On-Device Storage</h2>
-    <p>To save your game progress, Quack Dash stores only non-personal gameplay data locally on your device using Apple's standard <code>UserDefaults</code> storage:</p>
+    <h2>2. On-Device &amp; Private iCloud Storage</h2>
+    <p>To save and sync your game progress across your Apple devices, Quack Dash stores only non-personal gameplay data locally using Apple's <code>UserDefaults</code> and syncs it privately via Apple's iCloud Key-Value Storage (<code>NSUbiquitousKeyValueStore</code>) when iCloud is enabled on your device:</p>
     <ul>
       <li>Unlocked worlds, adventure levels, and star counts (Classic &amp; Turbo tracks)</li>
       <li>Best Classic Endless, Turbo Endless, and Daily Challenge scores</li>
       <li>Equipped duck skin and unlocked wardrobe items</li>
       <li>Sound effects and haptic feedback preferences</li>
     </ul>
-    <p>This data never leaves your device, is never uploaded to any server, and can be erased at any time from <strong>Settings &rarr; Reset All Progress</strong> inside the app or by deleting the app.</p>
+    <p>This gameplay data is stored strictly inside your own private Apple iCloud account and is never accessible to the developer or uploaded to any third-party server. You can erase all progress at any time from <strong>Settings &rarr; Reset All Progress</strong> inside the app.</p>
 
     <h2>3. Network Access &amp; Third-Party Services</h2>
-    <p>Quack Dash makes zero network requests and integrates no third-party SDKs, ad networks, analytics platforms, or tracking frameworks. Even the Daily Challenge course is generated deterministically on-device from the calendar date.</p>
+    <p>Quack Dash operates offline-first, connects to zero developer or third-party servers, and integrates no third-party SDKs, ad networks, analytics platforms, or tracking frameworks. The only system sync used is Apple's private iCloud Key-Value Storage so your progress transfers cleanly to a new iPhone or iPad. Even the Daily Challenge course is generated deterministically on-device from the calendar date.</p>
 
     <h2>4. Children's Privacy</h2>
     <p>Because Quack Dash collects zero personal information from anyone and contains no ads, in-app purchases, or external links to social networks, it is safe for players of all ages.</p>
